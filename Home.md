@@ -12,3 +12,6 @@ As I go through working to improve my knowledge and skillset, I thought it would
 ### Learn C
 - Seems like a good playlist: https://youtu.be/KnvbUiSxvbM?si=rnAXvrIqG438XnqG
 
+### Web Development Learning Resources
+- The Odin Project: https://www.theodinproject.com/
+
